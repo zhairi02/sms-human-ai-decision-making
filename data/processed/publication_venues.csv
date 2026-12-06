@@ -1,0 +1,42 @@
+Study ID,OpenAlex ID,DOI,Venue,Type
+P01,W4385716169,https://doi.org/10.1093/jamia/ocad118,Journal of the American Medical Informatics Association,article
+P02,W7225629709,https://doi.org/10.3390/ime5040127,International Medical Education,article
+P03,W4303520777,https://doi.org/10.1016/j.ijhcs.2022.102941,International Journal of Human-Computer Studies,article
+P04,W4407393525,https://doi.org/10.1007/s11547-025-01964-6,La radiologia medica,article
+P05,W4403307412,https://doi.org/10.2196/58666,JMIR Formative Research,article
+P06,W7214669285,https://doi.org/10.1038/s41598-026-73218-y,Scientific Reports,article
+P07,W4417524538,https://doi.org/10.1002/acm2.70425,Journal of Applied Clinical Medical Physics,article
+P08,W7203479594,https://doi.org/10.1111/nicc.70620,Nursing in Critical Care,article
+P09,W7204118682,https://doi.org/10.1186/s12909-026-10227-5,BMC Medical Education,article
+P10,W7135168588,https://doi.org/10.59275/j.melba.2026-87b1,The Journal of Machine Learning for Biomedical Imaging,article
+P11,W7169848495,https://doi.org/10.1186/s12909-026-09979-x,BMC Medical Education,article
+P12,W4408250977,https://doi.org/10.2196/58660,Journal of Medical Internet Research,article
+P13,W7223412686,https://doi.org/10.1111/lcrp.70071,Legal and Criminological Psychology,article
+P14,W4312085331,https://doi.org/10.1016/j.artint.2022.103839,Artificial Intelligence,article
+P15,W4385895991,https://doi.org/10.1145/3610218,Proceedings of the ACM on Human-Computer Interaction,article
+P16,W4413135150,https://doi.org/10.1080/10447318.2025.2539458,International Journal of Human-Computer Interaction,article
+P17,W4416225738,https://doi.org/10.1038/s41746-025-02023-0,npj Digital Medicine,article
+P18,W4280561034,https://doi.org/10.1093/jamiaopen/ooac031,JAMIA Open,article
+P19,W4412466443,https://doi.org/10.1186/s12911-025-03045-0,BMC Medical Informatics and Decision Making,article
+P20,W4408250184,https://doi.org/10.2196/64902,JMIR Medical Informatics,article
+P21,W4387629059,https://doi.org/10.1145/3582269.3615595,ACM Collective Intelligence Conference (CI),conference-paper
+P22,W4396658401,https://doi.org/10.2196/50939,JMIR Human Factors,article
+P23,W4407402958,https://doi.org/10.1136/bmjebm-2024-112919,BMJ Evidence-Based Medicine,article
+P24,W4417175135,https://doi.org/10.1016/j.landig.2025.100912,The Lancet Digital Health,article
+P25,W4408615376,https://doi.org/10.1145/3708359.3712157,ACM International Conference on Intelligent User Interfaces (IUI),conference-paper
+P26,,https://doi.org/10.1038/s41746-021-00385-9,npj Digital Medicine,article
+P27,,https://doi.org/10.1001/jama.2023.22295,JAMA,article
+P28,,https://doi.org/10.1111/bjop.12745,British Journal of Psychology,article
+P29,W4412563104,https://doi.org/10.1093/jamia/ocaf106,Journal of the American Medical Informatics Association,article
+P30,W7172446019,https://doi.org/10.30773/pi.2025.0330,Psychiatry Investigation,article
+P31,W7170090355,https://doi.org/10.3390/make8070216,Machine Learning and Knowledge Extraction,article
+P32,W7208707187,https://doi.org/10.1186/s12911-026-03818-1,BMC Medical Informatics and Decision Making,article
+P33,W7204998063,https://doi.org/10.1038/s41598-026-69263-2,Scientific Reports,article
+P34,W7164858740,https://doi.org/10.2196/104579,JMIR Formative Research,article
+P35,W7124798628,https://doi.org/10.1145/3788685,ACM Transactions on Computing for Healthcare,article
+P36,W4407103342,https://doi.org/10.2196/63923,JMIR Dermatology,article
+P37,W7142923853,https://doi.org/10.1186/s13033-026-00700-5,International Journal of Mental Health Systems,article
+P38,W7202395931,https://doi.org/10.1186/s12871-026-04173-4,BMC Anesthesiology,article
+P39,W4399910920,https://doi.org/10.1016/j.ijhcs.2024.103315,International Journal of Human-Computer Studies,article
+P40,W7162136137,https://doi.org/10.1136/jnis-2026-025339,Journal of NeuroInterventional Surgery,article
+P41,W7163127670,https://doi.org/10.1145/3816148,ACM Transactions on Computing for Healthcare,article

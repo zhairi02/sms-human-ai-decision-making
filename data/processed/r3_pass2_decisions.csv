@@ -1,0 +1,39 @@
+Export row (0-based),OpenAlex ID,Status,Reason,Evidence basis
+43,W7156848263,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+45,W4390950245,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+58,W7221735241,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+118,W7225856722,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+165,W7233926494,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+291,W7163910010,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+344,W7214307853,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+605,W4413330743,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+637,W7223202734,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+757,W7136832576,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+843,W7169616160,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+969,W7126468469,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+979,W4414832277,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+1142,W7213966896,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+1153,W7171387228,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+1175,W7219483706,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+1192,W7160268520,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+1568,W4403079646,Excluded,EC1: title explicitly identifies a secondary review or bibliometric synthesis,Title
+711,W7165791366,Excluded,IC2: title identifies a preprint; eligible journal version not established,Title/abstract
+669,W7237055538,Excluded,EC1: conceptual framework synthesizing existing literature; no primary evaluation,Title/abstract
+908,W7202395931,Provisional inclusion,Randomized junior clinician groups and unaided comparator in clinical scenarios,Title/abstract
+1287,W7160987722,Excluded,EC3/EC4: evaluates documentation quality rather than the AI-assisted clinical decision itself,Title/abstract
+1333,W4399910920,Provisional inclusion,Empirical comparison of individual and aggregated decisions under AI assistance in pathology,Title/abstract
+352,W7214921148,Excluded,EC1: evidence synthesis rather than primary study,Title/abstract
+136,W7162136137,Provisional inclusion,Crossover clinician reader study comparing diagnosis with and without AI,Title/abstract
+242,W7154066386,Pending,Physicians assess LLM reasoning; verify whether an eligible assisted decision task was performed,Title/abstract
+987,W7225992105,Pending,Clinical reasoning interviews; verify task-specific factors and extractable decision evidence,Title/abstract
+1410,W7208726344,Pending,Explainability needs interviews; verify whether existing AI decision workflows were evaluated,Title/abstract
+1433,W4409886922,Pending,Survey of autocontouring use; verify decision-specific outcomes and design factors,Title/abstract
+848,W7124313088,Excluded,EC2: experiment evaluates LLM legal memos rather than human decision makers,Title/abstract
+709,W7203768831,Excluded,EC1: conceptual evaluation framework grounded in a literature review,Title/abstract
+965,W7151567772,Pending,Survey including scenario-based trust; verify whether participants made or assessed AI-assisted decisions,Title/abstract
+767,W7163127670,Provisional inclusion,Within-subject physician treatment decisions under competing ML and trial evidence,Title/abstract
+473,W7224105653,Pending,Hypothetical AI imaging focus groups; verify whether task-specific evidence meets IC4 and IC5,Title/abstract
+1383,W4416994371,Pending,Risk prediction interviews; verify AI basis and specific decision outcomes,Title/abstract
+1162,W7204584142,Pending,Grounded theory of nurse-GenAI interaction; verify concrete high-stakes decision tasks,Title/abstract
+782,W7163705631,Excluded,"EC2: simulated decision makers, no human participants reported in abstract",Title/abstract
+1563,W4413902256,Excluded,"EC1/EC4: conceptual discussion of alignment, no primary human evaluation identified",Title/abstract

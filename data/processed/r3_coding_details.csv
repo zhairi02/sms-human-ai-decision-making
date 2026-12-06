@@ -1,0 +1,14 @@
+Study ID,Technical factor,Method
+P29,Sepsis alert / clinical workflow,Human-performance evaluation
+P30,LLM symptom assessment,Before/after ratings
+P31,Interaction protocols,Comparative study
+P32,LLM clinical assistance,Randomized comparison
+P33,Advice correctness / time pressure,Experiment
+P34,Diagnostic copilot,Randomized simulation
+P35,Recommendations / explanations,Comparative study
+P36,Timing and role of AI,Qualitative interviews
+P37,GenAI-assisted psychotherapy,Comparative evaluation
+P38,LLM reasoning assistance,Multi-arm controlled study
+P39,Group voting and AI reliance,Comparative evaluation
+P40,AI-assisted image interpretation,Reader study
+P41,AI treatment advice reliability,Comparative evaluation
