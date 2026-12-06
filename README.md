@@ -1,6 +1,6 @@
 # Technical Design and Human Reliance on AI-Assisted Decision-Making in High-Stakes Contexts
 
-Systematic Mapping Study — Master 1 MIAGE, Université Paris Nanterre, Research and Development (2026–2027).
+Systematic Mapping Study - Master 1 MIAGE, Université Paris Nanterre, Research and Development (2026–2027).
 
 This repository documents the R3 mapping, based on the OpenAlex searches of 24 November 2026 and the screening completed up to 6 December 2026. The mapping is limited to the selected corpus; it is not an exhaustive review.
 
