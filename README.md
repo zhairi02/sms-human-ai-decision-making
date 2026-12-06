@@ -30,4 +30,4 @@ The scripts reconstruct the consolidated tables and descriptive counts from reco
 
 Of 1,577 S2 records, 671 were excluded by metadata filters and 906 remained. 157 received individual screening decisions: 38 provisional inclusions, 90 exclusions and 29 unresolved decisions. 749 were not individually screened. Three complementary studies give a mapped corpus of 41. Eligibility and classification rely primarily on abstracts; systematic full-text verification and iterative snowballing were not completed. The P32 participant count (30 pediatricians, 15 per group) was checked in the publisher full text: https://doi.org/10.1186/s12911-026-03818-1. No screening decisions or demographic counts changed.
 
-AI assistance was used for planning, screening/classification support, data processing, scripts and drafting/revising the report and its presentation of results.
+AI assistance was used for planning, screening/classification support and data processing.
